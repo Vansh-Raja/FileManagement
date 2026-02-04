@@ -1,0 +1,9 @@
+pdfminer.six
+python-docx
+python-dotenv
+pytesseract
+Pillow
+pdf2image
+tqdm
+reportlab
+openai
